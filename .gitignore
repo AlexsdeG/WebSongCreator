@@ -1,3 +1,6 @@
+.env
+other_projects/*
+
 # Logs
 logs
 *.log
